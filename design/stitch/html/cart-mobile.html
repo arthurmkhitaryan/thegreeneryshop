@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Botanical Cart | The Botanical Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#b0cdbb",
+              "surface-container-high": "#e9e8e4",
+              "background": "#faf9f5",
+              "surface-variant": "#e3e2df",
+              "tertiary-fixed-dim": "#ffb59a",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#5a682f",
+              "on-background": "#1b1c1a",
+              "inverse-primary": "#b0cdbb",
+              "on-tertiary-container": "#f49673",
+              "on-error-container": "#93000a",
+              "surface-bright": "#faf9f5",
+              "surface": "#faf9f5",
+              "surface-container": "#efeeea",
+              "error": "#ba1a1a",
+              "primary": "#173124",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffdbcf",
+              "tertiary": "#521801",
+              "surface-container-highest": "#e3e2df",
+              "on-primary": "#ffffff",
+              "tertiary-container": "#6f2e13",
+              "primary-container": "#2d4739",
+              "on-primary-container": "#98b5a3",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#324c3e",
+              "on-tertiary": "#ffffff",
+              "outline": "#727973",
+              "secondary-fixed": "#d9eaa3",
+              "secondary-fixed-dim": "#bdce89",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#ccead6",
+              "outline-variant": "#c2c8c2",
+              "surface-tint": "#496455",
+              "on-surface": "#1b1c1a",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed": "#062014",
+              "on-tertiary-fixed-variant": "#763317",
+              "inverse-surface": "#2f312e",
+              "secondary": "#56642b",
+              "surface-container-low": "#f4f4f0",
+              "on-secondary-fixed": "#161f00",
+              "on-tertiary-fixed": "#380d00",
+              "secondary-container": "#d6e7a1",
+              "inverse-on-surface": "#f2f1ed",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "on-error": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #faf9f5;
+      }
+      .font-noto-serif { font-family: 'Noto Serif', serif; }
+      .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased">
+<!-- TopAppBar (From JSON Shared Components) -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f5]/80 dark:bg-[#1b1c1a]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#e3e2df]/50 transition-colors rounded-full active:scale-95 duration-300">
+<span class="material-symbols-outlined text-[#2D4739] dark:text-[#d6e7a1]">search</span>
+</button>
+</div>
+<div class="text-xl font-semibold text-[#2D4739] dark:text-[#faf9f5] font-noto-serif italic tracking-wide">
+            The Botanical Editorial
+        </div>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young woman with a serene expression, soft natural lighting, editorial photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRD7EnTNkhNUCF7Wt4HtfOaccuCe7YRhzrHlaehDYwmubuy_WUjLFoecZJF_NDOFYf9ekxzku2Z_XZUwv900myGH9sFqLbRR_FmiFvetpnFiExU7B-BPPxKzFH_9Yg5ZszGhlhpl5QzB2-Uf0ncbumfYAVj-DT1KS-kKtz6FtKESK4O1MP_IbmMg63NYKlYQj9feYyRi9TWun2VXElsncfjZgON0FChio-teNPmZTt1YhvP5ljXLMR3mVbgJXEOhu8rtV7waWlgUw"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-12 relative">
+<h1 class="font-noto-serif text-5xl md:text-6xl text-primary italic leading-tight mb-2">
+                Your Selection
+            </h1>
+<p class="font-plus-jakarta text-secondary opacity-80 tracking-wide uppercase text-xs">
+                Refining the living canvas of your home
+            </p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Cart Items List -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Item 1 -->
+<div class="flex gap-6 group">
+<div class="w-32 h-40 flex-shrink-0 bg-surface-container-low rounded-tl-[3rem] rounded-br-[3rem] overflow-hidden">
+<img alt="Fiddle Leaf Fig" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Architectural Fiddle Leaf Fig plant in a minimal terracotta pot, soft morning light, clean white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfUk_MD3QAASecWwxXa2WSj6MbNdqBS11D7bdy9BwFhWcJ0SjqRJ7TVnelG_wMjgRAUXqyy684KsdGP2fgovxsjn5jc7oscrz_ExbaWJcZvzKbV6-hAVyxVXKKL7bRTrtc-Rqb8A1Pdjr4JipdkXXavwiZeY6VuxbHKkffHCSFe7o0qeBW19HCtXu711ewiKoRbYxpZulG2pn8tXv62d6Mdobn0tEFuKV4pYgwdZy06KSySq1HhePA2WOz0KOWMx-11BCwoHIlfxY"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-noto-serif text-2xl text-primary">Fiddle Leaf Fig</h3>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="text-secondary text-sm mt-1">Lyrata Standard / 12" Pot</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-4">
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-plus-jakarta font-semibold text-sm">1</span>
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<span class="font-plus-jakarta font-bold text-tertiary">$185.00</span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-6 group">
+<div class="w-32 h-40 flex-shrink-0 bg-surface-container-low rounded-tr-[3rem] rounded-bl-[3rem] overflow-hidden">
+<img alt="Monstera Deliciosa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Lush Monstera Deliciosa leaf with characteristic splits, vibrant green, artistic shadows, moody interior lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4aF1ZdqWjiz7Dka_wlz9a8JOXt1GZIoIr4prgStIpvuajqBY3bmdiI40dXDzWbxMHEsxAtwlY0Bn2hqhSsohkgJRDqKCWZ14UdQWRrA8HT14qBW8e-3VFGSKvLVsNzhNQ3bQEmap7-n33SASMvjGYA5CXp9fGIa2e_cvcrEwQbX3L0avFnSLh4azGLNRBVdD1GqCb-3UlpnQYLKAfBfw0iXVGpoPQjajWq_d_3EjVbEiBhaWmPBbwPGMSIaQVgb8Iyw7ZVGALWtI"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-noto-serif text-2xl text-primary">Monstera Deliciosa</h3>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="text-secondary text-sm mt-1">Swiss Cheese Plant / 10" Pot</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-4">
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-plus-jakarta font-semibold text-sm">2</span>
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<span class="font-plus-jakarta font-bold text-tertiary">$140.00</span>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex gap-6 group">
+<div class="w-32 h-40 flex-shrink-0 bg-surface-container-low rounded-[2rem] overflow-hidden">
+<img alt="Snake Plant Zeylanica" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Tall Snake Plant Zeylanica with sharp vertical leaves, striking pattern, modern ceramic pot, soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6ANxK2mpGCiAKemRqDvxoy_4yoEPXvqumMXAQzaG2DZ54w41soZe9pX8i51o6RyUCi5g6yczK9yU5uqRBJF2KfP8LlOxSa_o-Ygk6OLasv8hrrM7FdvwiMxrGfYrpn1-xj1I07skLfSxsG5zTr737RbetQKMX_djqWyWCSlFYS3L8b_JZK6H6w_oXXu1U89tb3B98h30MKegb_8iFd9LwcmGSp4pk6Ymvtk7uk-ivnVoyi6WVgssYxy5mdf7HW7lWcMsI3L3xWG8"/>
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-noto-serif text-2xl text-primary">Snake Plant Zeylanica</h3>
+<button class="text-outline hover:text-error transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<p class="text-secondary text-sm mt-1">Vertical Accent / 8" Pot</p>
+</div>
+<div class="flex justify-between items-end">
+<div class="flex items-center bg-surface-container-low rounded-full px-4 py-1.5 gap-4">
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="font-plus-jakarta font-semibold text-sm">1</span>
+<button class="text-primary hover:opacity-60 transition-opacity">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+<span class="font-plus-jakarta font-bold text-tertiary">$65.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Order Summary Sidebar -->
+<aside class="lg:col-span-5">
+<div class="bg-surface-container-low rounded-xl p-8 sticky top-28">
+<h2 class="font-noto-serif text-3xl text-primary mb-8 italic">Order Summary</h2>
+<div class="space-y-4 font-plus-jakarta text-sm">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span class="font-semibold">$390.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Shipping</span>
+<span class="font-semibold">$24.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>Estimated Tax</span>
+<span class="font-semibold">$32.50</span>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/20 flex justify-between items-end">
+<div>
+<span class="block text-xs uppercase tracking-widest text-secondary font-bold mb-1">Total Amount</span>
+<span class="font-noto-serif text-4xl text-primary">$446.50</span>
+</div>
+</div>
+</div>
+<div class="mt-10 space-y-4">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full py-5 px-8 font-plus-jakarta font-bold tracking-wide shadow-lg shadow-primary/10 hover:opacity-90 transition-all active:scale-95">
+                            Proceed to Checkout
+                        </button>
+<button class="w-full text-secondary text-sm font-semibold hover:underline decoration-1 transition-all">
+                            Apply Promo Code
+                        </button>
+</div>
+<!-- Trust Indicators -->
+<div class="mt-12 grid grid-cols-2 gap-4">
+<div class="flex flex-col items-center text-center p-4 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">local_shipping</span>
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Climate Neutral Delivery</span>
+</div>
+<div class="flex flex-col items-center text-center p-4 bg-surface-container-lowest rounded-lg">
+<span class="material-symbols-outlined text-primary mb-2">eco</span>
+<span class="text-[10px] uppercase tracking-tighter text-on-surface-variant font-bold">Sustainable Sourcing</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Decorative Botanical Element -->
+<div class="mt-24 opacity-10 pointer-events-none select-none">
+<span class="material-symbols-outlined text-[12rem] text-primary rotate-12">potted_plant</span>
+</div>
+</main>
+<!-- BottomNavBar (From JSON Shared Components) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-[#faf9f5]/90 dark:bg-[#1b1c1a]/90 backdrop-blur-md z-50 rounded-t-[3rem] shadow-[0_-10px_30px_rgba(27,28,26,0.05)]">
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">home_max</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">potted_plant</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest">Catalog</span>
+</a>
+<!-- ACTIVE TAB: Cart -->
+<a class="flex flex-col items-center justify-center bg-[#d6e7a1] dark:bg-[#2D4739] text-[#173124] dark:text-[#faf9f5] rounded-full px-6 py-2 Active: scale-90 transition-transform duration-500" href="#">
+<span class="material-symbols-outlined mb-1">shopping_cart</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest font-bold">Cart</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>

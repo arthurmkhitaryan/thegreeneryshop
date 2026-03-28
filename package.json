@@ -1,0 +1,14 @@
+{
+  "name": "plant-shop",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@10.12.1",
+  "scripts": {
+    "dev:api": "pnpm --filter api start:dev",
+    "dev:web": "pnpm --filter web dev",
+    "build:api": "pnpm --filter api build",
+    "build:web": "pnpm --filter web build",
+    "build": "pnpm build:api && pnpm build:web",
+    "download-stitch-photos": "node scripts/download-stitch-photos.mjs"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source": "Stitch project 8080185717445274766 — get_project.designTheme",
+  "fonts": {
+    "headline": "Noto Serif",
+    "body": "Plus Jakarta Sans",
+    "label": "Plus Jakarta Sans"
+  },
+  "roundness": "ROUND_FULL",
+  "colors": {
+    "background": "#faf9f5",
+    "surface": "#faf9f5",
+    "surfaceContainerLow": "#f4f4f0",
+    "surfaceContainerHighest": "#e3e2df",
+    "surfaceLowest": "#ffffff",
+    "primary": "#173124",
+    "primaryContainer": "#2d4739",
+    "onPrimary": "#ffffff",
+    "secondary": "#56642b",
+    "secondaryContainer": "#d6e7a1",
+    "tertiary": "#521801",
+    "onSurface": "#1b1c1a",
+    "outline": "#727973",
+    "outlineVariant": "#c2c8c2"
+  }
+}

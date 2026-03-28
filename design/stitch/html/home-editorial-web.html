@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#d9eaa3",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e3e2df",
+              "on-background": "#1b1c1a",
+              "secondary-container": "#d6e7a1",
+              "on-tertiary-container": "#f49673",
+              "surface-container-low": "#f4f4f0",
+              "surface-dim": "#dbdad6",
+              "secondary-fixed-dim": "#bdce89",
+              "on-error-container": "#93000a",
+              "outline": "#727973",
+              "inverse-on-surface": "#f2f1ed",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#173124",
+              "on-primary-container": "#98b5a3",
+              "background": "#faf9f5",
+              "tertiary-container": "#6f2e13",
+              "primary-fixed": "#ccead6",
+              "on-tertiary-fixed": "#380d00",
+              "inverse-surface": "#2f312e",
+              "surface-container": "#efeeea",
+              "on-surface": "#1b1c1a",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#763317",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed-variant": "#324c3e",
+              "secondary": "#56642b",
+              "surface-tint": "#496455",
+              "tertiary": "#521801",
+              "surface-container-high": "#e9e8e4",
+              "surface": "#faf9f5",
+              "primary-fixed-dim": "#b0cdbb",
+              "on-secondary-container": "#5a682f",
+              "surface-bright": "#faf9f5",
+              "on-secondary-fixed": "#161f00",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#ffb59a",
+              "inverse-primary": "#b0cdbb",
+              "surface-variant": "#e3e2df",
+              "outline-variant": "#c2c8c2",
+              "on-primary-fixed": "#062014",
+              "tertiary-fixed": "#ffdbcf",
+              "primary-container": "#2d4739"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #faf9f5; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="text-on-surface antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-12">
+<a class="text-2xl font-serif italic tracking-tight text-emerald-950 dark:text-emerald-50" href="#">The Botanical Editorial</a>
+<div class="hidden md:flex gap-8 items-center font-sans text-sm tracking-wide text-emerald-800/70 dark:text-emerald-200/60">
+<a class="hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Collections</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Care Guides</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Journal</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-6 text-emerald-900 dark:text-emerald-500">
+<button class="material-symbols-outlined scale-100 active:scale-95 transition-transform" data-icon="search">search</button>
+<button class="material-symbols-outlined scale-100 active:scale-95 transition-transform" data-icon="shopping_bag">shopping_bag</button>
+<button class="material-symbols-outlined scale-100 active:scale-95 transition-transform" data-icon="person">person</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-24 pb-16 px-12 overflow-hidden bg-background">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-12 gap-8 items-center w-full relative z-10">
+<div class="col-span-12 lg:col-span-6 flex flex-col gap-8 order-2 lg:order-1">
+<h1 class="text-6xl md:text-8xl leading-[1.1] tracking-tight text-primary font-headline">
+                    Cultivating <br/>
+<span class="italic font-normal">Living Art</span>
+</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-md font-body leading-relaxed">
+                    Elevate your sanctuary with rare botanical specimens and curated design vessels, delivered with ancestral care.
+                </p>
+<div class="flex items-center gap-6 pt-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-medium tracking-wide shadow-lg shadow-primary/10 hover:shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+                        Shop the Collection
+                    </button>
+<button class="text-secondary font-semibold hover:underline decoration-secondary/30 underline-offset-8 transition-all px-4 py-4">
+                        Explore Care Guides
+                    </button>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 relative order-1 lg:order-2">
+<div class="relative w-full aspect-[4/5] rounded-[3rem] overflow-hidden rotate-1 shadow-2xl">
+<img alt="Lush Monstera Deliciosa" class="w-full h-full object-cover scale-110 hover:scale-100 transition-transform duration-[2000ms]" data-alt="Close-up of a large, vibrant green Monstera Deliciosa leaf with intricate natural perforations, soft dappled sunlight filtering through, high-end editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA06XiBXVAeIguJs9ydUix5wbCRgV3rOf1t_I-R66eTuWwR_0vltF0bR-MVVr0k-WCNXisnqGujEpgzvQBJJtl6LEsC9PVXCHIQ42_-6zxNP34_2jRYsQWl0zBuAr3GGYlyeG5Q4v-EhqA3Cf0VcYUjKCIypune91AEB62ntlHwR5yRDuq3Fdu6Nlst94KZCngHAFLEg6v0LPFUWgWdD06vk-Z9pODidBfn0abn9o3HQzzvX0knXxD8NmAeBsLwFDpVTAVefE2_Xig"/>
+</div>
+<!-- Asymmetric overlap element -->
+<div class="absolute -bottom-12 -left-12 w-64 h-80 bg-surface-container-low rounded-lg p-8 hidden md:block shadow-sm">
+<div class="flex flex-col gap-4">
+<span class="text-tertiary font-label text-xs uppercase tracking-[0.2em]">Featured Species</span>
+<h3 class="text-2xl font-serif text-primary">Monstera Thai Constellation</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed italic">"A celestial masterpiece of variegation and form."</p>
+<div class="mt-4 flex items-center justify-between">
+<span class="text-primary font-bold">$245.00</span>
+<span class="material-symbols-outlined text-secondary" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative subtle shape -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-surface-container-low -z-10 rounded-l-[10rem]"></div>
+</header>
+<!-- Seasonal Edit (Bento Grid) -->
+<section class="py-24 px-12 bg-background">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="flex flex-col gap-2">
+<span class="text-tertiary font-label text-sm uppercase tracking-widest">Summer 2024</span>
+<h2 class="text-5xl font-serif text-primary">The Seasonal Edit</h2>
+</div>
+<a class="text-secondary font-medium hover:text-primary transition-colors flex items-center gap-2 pb-2" href="#">
+                    View full curation <span class="material-symbols-outlined text-sm" data-icon="north_east">north_east</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-8 h-auto md:h-[800px]">
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-lg overflow-hidden group">
+<div class="relative h-full">
+<img alt="Lush Ficus Lyrata" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000" data-alt="A tall Ficus Lyrata tree in a minimalist white ceramic pot, standing in a bright sunlit room with clean architectural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA09aI566_WZpVy6OVw82TaI0YpgtgC9lh6ZU8JbwvyUO2pjjFvSv3jOtaVJCttp49YtsGYV5i8vdjd-nzkmuVyY8kTBFw1ImkMkD7YgLSa68N1cayjzN8J1UHWPF6A84QySvOMNzm3SdNV5K60ntWYwYeZL9sXl-E2u5aPFEhyBEfMZvy-A3q-Cfpb0kH6dV4VOncSQtvTsWVtYDr1Zz58_W8QoFSKOy7RcJI59QzwEFVFBP3fMiXAu7GBTVqPtD0XH78szlzZ3UY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-10 left-10 text-white">
+<span class="text-xs uppercase tracking-widest mb-2 block">Premium Collection</span>
+<h3 class="text-3xl font-serif">The Majestic Ficus</h3>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-low rounded-lg p-12 flex flex-col justify-center items-center text-center gap-6 relative overflow-hidden">
+<div class="z-10">
+<h3 class="text-3xl font-serif text-primary">Limited Edition Ceramics</h3>
+<p class="text-on-surface-variant max-w-xs font-body">Hand-thrown by local artisans in Portland, finished in botanical glazes.</p>
+<button class="mt-4 bg-primary text-on-primary px-8 py-3 rounded-full text-sm font-medium">Explore Pottery</button>
+</div>
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-secondary-container/30 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden group">
+<img alt="Small succulent" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Top down view of a diverse succulent collection in small terracotta pots arranged on a rustic wooden table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd3wNikGvlHJD8MIEJJn53iq27aLOY0cGtlKVsW0ceSK6VX75GthsBdeYWFTYhR7M6UY-abn16CNe_YDdrnB2zfLN-3Q4Zi7ZhlisZwqB8JArCNcCSf3MsF6qDjJTva4S8MI7hONIE7Zl-zb0Q_VzqK3Hnvj1iUGKkcVV7suX6jNZ0E1zZjX5gcl51po5ddvw34Bbnb3W_T9z9HTqBjkfoDCHaBTd2Zl9gIyfnUyZ9Vvp--6icaQzLa6VAfsosuTr1Pfs0tDv4NoA"/>
+</div>
+<div class="bg-primary text-on-primary rounded-lg p-8 flex flex-col justify-end gap-4">
+<span class="material-symbols-outlined text-4xl text-secondary-container" data-icon="local_florist">local_florist</span>
+<h4 class="text-xl font-serif">Gift the Growth</h4>
+<p class="text-sm opacity-80 font-body">Personalized plant subscriptions for your favorite spaces.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Popular Categories -->
+<section class="py-24 px-12 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto">
+<h2 class="text-4xl font-serif text-primary mb-16 text-center">Browse by Environment</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<!-- Category 1 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-[3rem] mb-6 aspect-[3/4]">
+<img alt="Succulents" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1.5s]" data-alt="Artistic macro photography of various rare succulents showing detailed textures and soft pink and green hues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSnjkvMefTMDLo-zwDiv1IPk65ydm0lLhJmazz9LqkR4HUhPsP36FSCtJzbW4RRti7nFHbhxHHalsF61KjAHhnUx7uTSUUzr5YT4ol0dlu8_AqsUgUk56zbhEkFVbAWZE_QwrlNLBFW4FsWymzjqYDCFH4B5ch2f9b7qmozzSdlzVkFB3hDIRJ-3c87OiAT_DiiwZLjoK6o8E0hi3dyeI49g7cSCSfiu_E2x1itO0GwmzgOTaGAkJCN_iH9NwcH3HPW4AOV3zl2OI"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<h3 class="text-2xl font-serif text-primary text-center group-hover:italic transition-all">Succulents</h3>
+<p class="text-on-surface-variant text-center text-sm font-body mt-2">Drought-tolerant, structural beauties.</p>
+</div>
+<!-- Category 2 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-[1rem] rounded-tr-[5rem] rounded-bl-[5rem] mb-6 aspect-[3/4] shadow-lg">
+<img alt="Indoor Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1.5s]" data-alt="A lush Strelitzia Nikolai (Giant White Bird of Paradise) tree in a tall minimalist pot, creating a vertical focal point in a high-end interior." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmnm57EaxMx9BeWBuSXljugfqY1M6yHlt5kFKyPNBrGaEQrx5qbeZXul2BWLSF1cD9yBcCcpuuq9zvpELE8qEwtl0bXwn-hKdXFKfCPleG4muh7wOX2lN9ICk-qlHp_GYi_43jBgkZnz77zG4YQXRzsbp8IGPCOAZk3ELMDoP66B8H8WNFhnR1f35bVo57krZXLiZXQ0Pj22ScbNpeQz6vjtLtbAiTveMWnXdCcFu7h96u2lEMPxOBt-iMbEcaWMEyAliQvfJmEq8"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<h3 class="text-2xl font-serif text-primary text-center group-hover:italic transition-all">Indoor Trees</h3>
+<p class="text-on-surface-variant text-center text-sm font-body mt-2">Stature and elegance for your foyer.</p>
+</div>
+<!-- Category 3 -->
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-[3rem] mb-6 aspect-[3/4]">
+<img alt="Flowering" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[1.5s]" data-alt="Close up of an Anthurium plant with vibrant red heart-shaped flowers and glossy deep green leaves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFzSjnvsyAnhhyxTlavF91wtXGVoqGrkojO2LC9PcE_nN_AQsk-dEHZKFymlrSwpJXMA5sSkjJDaO3gc8fNC2xzNgaNq8d8bUy_schOv8Ie_n8KeY_oN-hkHTvoxl-CoYDfz7wFr1mLw4WWUvN-E_2PE-P2mdzpL3ynf_HeXlV3T8M04rQ8QoSknluTubnkBN3bKFoTm9Yi1Rle6hmNxFJfDbhiT7Km0cHFBrxm7869NNhGXO_PuN-Zt6hRBfT93yPQuXS6oSYrZE"/>
+<div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+<h3 class="text-2xl font-serif text-primary text-center group-hover:italic transition-all">Flowering</h3>
+<p class="text-on-surface-variant text-center text-sm font-body mt-2">Seasonal blooms to brighten any corner.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Now (Horizontal Scroller) -->
+<section class="py-24 px-12 bg-background">
+<div class="max-w-screen-2xl mx-auto">
+<div class="flex justify-between items-center mb-12">
+<h2 class="text-4xl font-serif text-primary">Trending Now</h2>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto gap-8 no-scrollbar pb-12 snap-x">
+<!-- Product Card 1 -->
+<div class="min-w-[320px] snap-start group">
+<div class="bg-surface-container-lowest rounded-lg p-4 mb-4 relative transition-transform group-hover:-translate-y-2">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container mb-4">
+<img alt="ZZ Plant" class="w-full h-full object-cover" data-alt="A healthy ZZ plant in a stylish textured matte black pot against a neutral off-white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD29Ky0QOrAhrSoQRuKS-KywOrtcYZkUejbmYTjActuc1AatHl3ZnfhlDAaKJs89t09hr42wjry-LRPJHOBpe7g5nif6JyoEUuI54nF_bwqAHGPD4YEGLkMdbVYR8Chn7tbMYzqJUqnT2SZB3MfRidm229IZlRRo5CoNGnlR4A9XzD1KbXtuNeLhAHeL7muLXpU5K9er-xJ9g4alrwMQRcIn-tJtDwjkb-BuapfdDxj1t86ZU2vbqISszPxUxSihlCk01qe361rXbk"/>
+</div>
+<h4 class="text-lg font-serif text-primary">Raven ZZ Plant</h4>
+<div class="flex justify-between items-center mt-2">
+<span class="text-tertiary font-bold">$42.00</span>
+<span class="text-on-surface-variant text-xs font-label">Low Maintenance</span>
+</div>
+<button class="absolute top-8 right-8 w-10 h-10 bg-white/80 backdrop-blur rounded-full flex items-center justify-center text-primary opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[320px] snap-start group">
+<div class="bg-surface-container-lowest rounded-lg p-4 mb-4 relative transition-transform group-hover:-translate-y-2">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container mb-4">
+<img alt="Snake Plant" class="w-full h-full object-cover" data-alt="Sansevieria Laurentii snake plant in a cream ceramic pot, showcasing its tall, upright variegated leaves." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM029BcBhtR_rq9Qbjn3unZo5Qm25Xth7fvR2vEoduQ0So7YQIpEZMMMX3RW53kG5ZEmwFhW0RrtQjV5kCABRkBMmA9bQwwfXmtdR0byLCug0owDfAQK8ml1PMP4FmwMSiymE0snGKnT2ilRSgM4-Ny3kCPyzC6y-DjSnn8hB2n5zIGIKtVDLsI5sz2mQLWV8lPQGM67t1UCjGSWXOWuy7fDmewXfE8ODeSatw1XL3ysU1Wj6G5OU7EuAlX7RoG_JF61EicLEzD6U"/>
+</div>
+<h4 class="text-lg font-serif text-primary">Laurentii Sansevieria</h4>
+<div class="flex justify-between items-center mt-2">
+<span class="text-tertiary font-bold">$38.00</span>
+<span class="text-on-surface-variant text-xs font-label">Air Purifying</span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[320px] snap-start group">
+<div class="bg-surface-container-lowest rounded-lg p-4 mb-4 relative transition-transform group-hover:-translate-y-2">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container mb-4">
+<img alt="Pothos" class="w-full h-full object-cover" data-alt="A trailing Marble Queen Pothos with striking white and green leaves spilling over a modern minimalist hanging planter." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0zPlAC6UotoFhu3Uo3s7CxXZH_t4XeN6sWbq0_XkZIgJ6AbLjMZ0r1jrKXa4rlZtpctm-d0QB1Vo4UPxUfWqKHbAMfCXNOE79xXuJJVzxkqAEzOUGIO800FpReJ724U7bgvBNlenldLbllNIwJS3ZxqXbvJUPJAMYnc6GTPbClXe9DwJaatkxatNUULSLXnPFqBYyK1tbUrJm5Gnzybnv0ZtXHj6c8m8caSTssWSItQeaa5BxBf4PBeglPtdYh4tqvxmw_pBHXuY"/>
+</div>
+<h4 class="text-lg font-serif text-primary">Marble Queen Pothos</h4>
+<div class="flex justify-between items-center mt-2">
+<span class="text-tertiary font-bold">$28.00</span>
+<span class="text-on-surface-variant text-xs font-label">Vining Habitat</span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="min-w-[320px] snap-start group">
+<div class="bg-surface-container-lowest rounded-lg p-4 mb-4 relative transition-transform group-hover:-translate-y-2">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container mb-4">
+<img alt="Philodendron" class="w-full h-full object-cover" data-alt="A compact Philodendron Birkin with distinctive white pinstripes on dark green leaves in a small terracotta pot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFzojLXn2Ny_eaiUITHzaI9tcXoq-vnhJmQwB5hIRIRFcrCtsedLq4-Xb0_j5vt89TQNLHJcny9JbPeX6YfbhO6-xWISbv2OFl2b8uOCGI2oI9cI2QUIzx1_HbhlCRyPMGcaYAmCPigBgek2PVqnGf2rB7AymJETiFIqTM3bF5ktl1KLj6wsYTMNNMzDwv8k0da1fZVUybQX3cE4_ob3e5UU4TRUKV96ep3gw2Jb7Vfj1kX8yErGk7Vieh4F0Zusgw4FWl1XIqxIk"/>
+</div>
+<h4 class="text-lg font-serif text-primary">Philodendron Birkin</h4>
+<div class="flex justify-between items-center mt-2">
+<span class="text-tertiary font-bold">$34.00</span>
+<span class="text-on-surface-variant text-xs font-label">Rare Variety</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Green Community Join Section -->
+<section class="py-32 px-12 bg-primary overflow-hidden relative">
+<div class="max-w-screen-md mx-auto text-center relative z-10">
+<span class="text-on-primary-container font-label text-sm uppercase tracking-[0.3em] mb-4 block">The Inner Circle</span>
+<h2 class="text-5xl font-serif text-on-primary mb-8">Join the Green Community</h2>
+<p class="text-on-primary/70 text-lg mb-12 max-w-lg mx-auto leading-relaxed">
+                Receive monthly editorial care guides, early access to rare drops, and botanical wisdom directly in your inbox.
+            </p>
+<form class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+<input class="flex-grow bg-white/10 border-none rounded-full px-8 py-4 text-on-primary placeholder:text-on-primary/40 focus:ring-2 focus:ring-secondary-fixed transition-all" placeholder="Your email address" type="email"/>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform active:scale-95">Subscribe</button>
+</form>
+</div>
+<!-- Abstract background plants -->
+<div class="absolute -left-20 -bottom-20 opacity-20 pointer-events-none scale-150">
+<span class="material-symbols-outlined text-[30rem] text-on-primary-container" data-icon="psychiatry">psychiatry</span>
+</div>
+<div class="absolute -right-20 -top-20 opacity-20 pointer-events-none scale-150">
+<span class="material-symbols-outlined text-[20rem] text-on-primary-container" data-icon="nature">nature</span>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-900 w-full mt-20">
+<div class="flex flex-col md:flex-row justify-between items-start px-12 py-16 gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-6 max-w-sm">
+<a class="font-serif text-lg text-emerald-950 dark:text-emerald-50" href="#">The Botanical Editorial</a>
+<p class="font-sans text-sm tracking-wide text-emerald-900/80 dark:text-emerald-100/70 leading-relaxed">
+                    Thoughtfully curated living art for the intentional home. Based in the Pacific Northwest, shipping nationwide with sustainable practices.
+                </p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-primary dark:text-emerald-400 text-sm uppercase tracking-widest">Shop</h5>
+<div class="flex flex-col gap-2 font-sans text-sm text-emerald-800/60 dark:text-emerald-200/50">
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">All Plants</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Accessories</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Rare Finds</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Gift Cards</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-bold text-primary dark:text-emerald-400 text-sm uppercase tracking-widest">Support</h5>
+<div class="flex flex-col gap-2 font-sans text-sm text-emerald-800/60 dark:text-emerald-200/50">
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Shipping &amp; Returns</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Wholesale</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Contact</a>
+<a class="hover:text-emerald-950 dark:hover:text-white transition-all" href="#">Privacy Policy</a>
+</div>
+</div>
+<div class="flex flex-col gap-4 col-span-2 md:col-span-1">
+<h5 class="font-bold text-primary dark:text-emerald-400 text-sm uppercase tracking-widest">Follow</h5>
+<div class="flex gap-4 text-emerald-900/80">
+<button class="material-symbols-outlined text-2xl hover:text-primary transition-colors" data-icon="photo_camera">photo_camera</button>
+<button class="material-symbols-outlined text-2xl hover:text-primary transition-colors" data-icon="share">share</button>
+<button class="material-symbols-outlined text-2xl hover:text-primary transition-colors" data-icon="mail">mail</button>
+</div>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 text-center md:text-left font-sans text-xs tracking-wide text-emerald-900/50 dark:text-emerald-100/40 w-full max-w-screen-2xl mx-auto">
+            © 2024 The Botanical Editorial. Cultivating elegance.
+        </div>
+</footer>
+</body></html>

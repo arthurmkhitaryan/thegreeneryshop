@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Botanical Editorial | Desktop Catalog</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#d9eaa3",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e3e2df",
+              "on-background": "#1b1c1a",
+              "secondary-container": "#d6e7a1",
+              "on-tertiary-container": "#f49673",
+              "surface-container-low": "#f4f4f0",
+              "surface-dim": "#dbdad6",
+              "secondary-fixed-dim": "#bdce89",
+              "on-error-container": "#93000a",
+              "outline": "#727973",
+              "inverse-on-surface": "#f2f1ed",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#173124",
+              "on-primary-container": "#98b5a3",
+              "background": "#faf9f5",
+              "tertiary-container": "#6f2e13",
+              "primary-fixed": "#ccead6",
+              "on-tertiary-fixed": "#380d00",
+              "inverse-surface": "#2f312e",
+              "surface-container": "#efeeea",
+              "on-surface": "#1b1c1a",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#763317",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed-variant": "#324c3e",
+              "secondary": "#56642b",
+              "surface-tint": "#496455",
+              "tertiary": "#521801",
+              "surface-container-high": "#e9e8e4",
+              "surface": "#faf9f5",
+              "primary-fixed-dim": "#b0cdbb",
+              "on-secondary-container": "#5a682f",
+              "surface-bright": "#faf9f5",
+              "on-secondary-fixed": "#161f00",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#ffb59a",
+              "inverse-primary": "#b0cdbb",
+              "surface-variant": "#e3e2df",
+              "outline-variant": "#c2c8c2",
+              "on-primary-fixed": "#062014",
+              "tertiary-fixed": "#ffdbcf",
+              "primary-container": "#2d4739"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #faf9f5;
+        }
+    </style>
+</head>
+<body class="font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="text-2xl font-serif italic tracking-tight text-emerald-950 dark:text-emerald-50">
+                The Botanical Editorial
+            </div>
+<div class="hidden md:flex items-center gap-10 font-serif text-emerald-900 dark:text-emerald-100 antialiased">
+<a class="text-emerald-900 dark:text-emerald-50 border-b border-emerald-900 dark:border-emerald-50 pb-1 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Collections</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Care Guides</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">Journal</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300" href="#">About</a>
+</div>
+<div class="flex items-center gap-6 text-emerald-900 dark:text-emerald-500">
+<button class="scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-20 px-12 max-w-screen-2xl mx-auto flex gap-12">
+<!-- Sidebar Filter -->
+<aside class="w-64 flex-shrink-0 space-y-12">
+<div>
+<h3 class="font-headline text-xl mb-6 text-primary italic">Shop by Category</h3>
+<ul class="space-y-4">
+<li>
+<button class="flex items-center gap-3 text-secondary hover:text-primary transition-colors">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span>Ferns</span>
+</button>
+</li>
+<li>
+<button class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors">
+<span class="w-2 h-2 rounded-full bg-transparent"></span>
+<span>Succulents</span>
+</button>
+</li>
+<li>
+<button class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors">
+<span class="w-2 h-2 rounded-full bg-transparent"></span>
+<span>Rare Finds</span>
+</button>
+</li>
+<li>
+<button class="flex items-center gap-3 text-on-surface-variant hover:text-primary transition-colors">
+<span class="w-2 h-2 rounded-full bg-transparent"></span>
+<span>Floor Plants</span>
+</button>
+</li>
+</ul>
+</div>
+<div class="p-6 bg-surface-container-low rounded-lg">
+<h3 class="font-headline text-lg mb-4 text-primary">Plant Size</h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-primary text-on-primary rounded-full text-sm cursor-pointer">Small</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm cursor-pointer hover:bg-surface-container-highest transition-colors">Medium</span>
+<span class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm cursor-pointer hover:bg-surface-container-highest transition-colors">Large</span>
+</div>
+</div>
+<div>
+<h3 class="font-headline text-lg mb-4 text-primary">Difficulty</h3>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded-sm bg-surface-container-low border border-outline-variant/20 group-hover:bg-surface-container-highest transition-colors"></div>
+<span class="text-sm text-on-surface-variant">Easy Care</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded-sm bg-primary border border-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-xs" style="font-size: 14px;">check</span>
+</div>
+<span class="text-sm text-on-surface">Intermediate</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded-sm bg-surface-container-low border border-outline-variant/20 group-hover:bg-surface-container-highest transition-colors"></div>
+<span class="text-sm text-on-surface-variant">Botanist Only</span>
+</label>
+</div>
+</div>
+<div class="pt-8">
+<div class="relative rounded-lg overflow-hidden h-64 flex items-end p-6">
+<img alt="Botanical Care" class="absolute inset-0 w-full h-full object-cover" data-alt="Close up of lush green Monstera leaf with soft morning light and natural shadows in a minimalist conservatory setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt3O6gOrU8banbyyLchfTQRuQ1FSVXI-TRzUM8oa4nNhfWbMf49JVDqeIAX5TYFCcLGTORxHghPUWUJSmzqnABcTOMJUc_xMgccnKrBmkx_wp2q4m-_eLR1s4ANUAhza-z8RomiEBBb6tcj53oC85C2RwnvM-O1pJhIr-ThQGh54NFU2aQ8dduLmyHIbksWoqxN9O0AOvw7jP1X54JsdjtTcThZ0hqIVKVlgjlJ5I0vPlTxGNyLZyCyyEEbEF9FeZuUiz4k61ik2g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="relative">
+<p class="text-on-primary font-headline italic mb-2">Winter Care</p>
+<a class="text-on-primary/80 text-xs tracking-widest uppercase hover:text-white transition-colors underline decoration-secondary-fixed" href="#">Read Journal</a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<section class="flex-1">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h1 class="font-headline text-4xl text-primary tracking-tight mb-2">The Fern Collection</h1>
+<p class="text-on-surface-variant max-w-md">Lush, ancient, and endlessly graceful. Explore our curated selection of shade-loving botanical wonders.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-3 bg-surface-container-low text-on-surface text-sm rounded-full flex items-center gap-2 hover:bg-surface-container-high transition-colors">
+                        Sort: Newest
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Bento-style inspired grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-16">
+<!-- Product Card 1 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Blue Star Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Artistic studio shot of a Blue Star Fern in a terracotta pot against a clean cream background with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQNJFMXLVT-zkv1-Pe7m03XkFErg2E17UzRCVi1EcfElA_LIaNkdCCKMBdsz6bPsgVgJUOcfPU9_itaQswHavLBso2z1Zhq99m72adBzMIzeDF3yZr-MTmdBubhXdEZK-F7TmXODeYRbHddu8-3A_GJhUmDbIiyyuRri3as2tIi0a-jwbvoiBfjoqk3aY_mtxi7iuwtGI3JLl-0y46gdc9wfydw5XiReT2-poL2KE77RmIZ8eUVStswOrhLFNEXUPEV4bPlTZTI8A"/>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Phlebodium aureum</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Blue Star Fern</h2>
+<span class="font-body text-tertiary">£24.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Maidenhair Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant Maidenhair fern with delicate green leaves cascading over the side of a minimal white ceramic pot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7XAEwLNyRtfrd5DFovzag18tXleacAR7uzbdAmLU-Y8dzh8zJJnUqev9hqvQ8Qq8c4uMjiyt6qZrJq-TfxNsMfsThqDlcxgUlAyXDf5VuNpiAGjLOuBCgEYofwWwM8M802pQdkSvFv3Js_ha-rzbepLx5xDq-qEGQhdkgYvK5AdGIWsRB3-scJFNzJKHgMMaYts6G1dI9Mv0FZ0rCnfVm8AcaE14ro4PMN8lXpt7QZZdkIdmNxXvJipbXZS0RoQivmLrUPdthaLw"/>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Adiantum</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Maidenhair Fern</h2>
+<span class="font-body text-tertiary">£18.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Staghorn Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Exotic Staghorn fern mounted on a rustic wooden plaque in a bright sunlit interior garden space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilRGdtmxHfVqLCArl_f-W1hTo2JIuTqQcqReSJh1nBNPTU7urfbtsqAnPZkh2cTEURqswXarIX2ePRHB8A7YMyRmXyB9ju_s9dH-m9jIZHiYRUaPKdGpEXhDywa8ZgwefPU0QVMU6h_VFXHGaDVfNdlRbyQ7Vqku6rPaMLYG8uT-xfmmD6tj1ZJTQ9qtkkZOhXCnFCHnE7MhlSgxTk1D1ebp0nEdb3u2TKvtASo3C0CA5x5jsVpp3wVNH4he3IaFHqLbQxuxPjqo"/>
+<div class="absolute top-6 left-6 px-3 py-1 bg-tertiary/90 text-on-tertiary text-[10px] tracking-widest uppercase rounded-full backdrop-blur-sm">Rare</div>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Platycerium</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Staghorn Fern</h2>
+<span class="font-body text-tertiary">£55.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Boston Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Dense bushy Boston fern in a hanging macrame planter with soft-focus botanical background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkuIQg0RWhTR0ThNzj2mO5rVyZNJVArgboDJdxcGyVDXY_QuOXe3ZGp-SQSYtpCSmsfPULxIza6pl-P0ly0U8WhkS6l4vnTEL0HRLMw8JPh_ng2cF4qjIU7Gl9BcjM12UvGHYznnCuZgtKeSxak4BaFW2sBpUE8_kAmh6uYcRGychDNysdGC6yr5-I-jiEYI1v7n7e3nk4lM2jrNGiDqDAf9TxzIAUQdh_sGKkrhIMtCyMqFPSzkJR4Bs6gZ519b4q73kMJZMGPK8"/>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Nephrolepis exaltata</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Boston Fern</h2>
+<span class="font-body text-tertiary">£16.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 5 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Bird's Nest Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Bird's Nest Fern with its characteristic wavy bright green leaves in a minimal concrete pot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_V_Ak2mMC3oUUeV3v2IIA_yFHgZiBISY91xQRvhOmjhDtzOLEP_imuQcrVnJePS6aeCS-_3GPmykO5sZkxPtmWpr_RrB2y8SWmTPRGfkbjSMGZgnCEzhJzvF0fAWQzHobonjYFqryk4i5znQKmXSH45doscTTnFQyB2yN_M5Aa7AX6CrajH-qKUtJlg0JlGBhus0JG1xZ3TjgB0O-A2fxJvDoqs3lAJ172P4mhZN7ltGyGZuD7Ltc5a4LKBtBrKD2wrQbPVfZZFA"/>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Asplenium nidus</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Bird's Nest Fern</h2>
+<span class="font-body text-tertiary">£22.00</span>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group">
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low mb-6">
+<img alt="Silver Lady Fern" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Lush Silver Lady fern with architectural fronds growing from a dark ceramic pot in a moody conservatory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyUjVkHWQ9S8b2D4R2i20rKT9pmaWXJ_Ca8PJk4Vo08Qrx3E5UqwwW3j8ozmQ2MTAR6XyAlkUUNseCsKTnuDHPOVFZLuQogF-gYQ6Vo1uMPWEXRkIGWamfMgdem6AWBY9oRlsWK1fcLVw-XZUT7zvP7WAWtYDP4NcBh-YfsaAHgHVlvUqphj976uWvHjI7ZkjAQ9qlruBbZYktLhuNqKnh5Gn5MSai6cHmHvk3SGEK2Zbxo5zfx9hdjDzAK9Ym0_RxGsd4AqDqOHI"/>
+<button class="absolute bottom-6 right-6 w-12 h-12 rounded-full bg-surface-container-lowest shadow-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="material-symbols-outlined text-primary">add</span>
+</button>
+</div>
+<div class="space-y-1">
+<p class="font-label text-xs uppercase tracking-widest text-secondary">Blechnum gibbum</p>
+<div class="flex justify-between items-baseline">
+<h2 class="font-headline text-2xl text-primary italic">Silver Lady Fern</h2>
+<span class="font-body text-tertiary">£32.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-24 flex flex-col items-center gap-6">
+<button class="px-12 py-4 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-medium tracking-wide scale-100 active:scale-95 transition-all shadow-md">
+                    Explore More Ferns
+                </button>
+<p class="text-sm text-on-surface-variant font-label">Showing 6 of 24 botanical specimens</p>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-stone-100 dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-start px-12 py-16 gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-6 max-w-xs">
+<div class="font-serif text-lg text-emerald-950 dark:text-emerald-50">The Botanical Editorial</div>
+<p class="font-sans text-sm tracking-wide text-emerald-900/80 dark:text-emerald-100/70">
+                    A curated gallery of exceptional flora. We believe every home deserves a touch of the wild, refined for the modern eye.
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-x-16 gap-y-4">
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm tracking-wide" href="#">Privacy Policy</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm tracking-wide" href="#">Shipping &amp; Returns</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm tracking-wide" href="#">Wholesale</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm tracking-wide" href="#">Contact</a>
+</div>
+<div class="space-y-4">
+<p class="text-xs font-label uppercase tracking-widest text-secondary">Join The Journal</p>
+<div class="flex gap-2">
+<input class="bg-surface-container-lowest border-none rounded-sm px-4 py-2 text-sm focus:ring-1 focus:ring-primary w-48" placeholder="Your email" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-sm text-sm font-medium transition-opacity hover:opacity-90">Sign Up</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 text-center font-sans text-sm tracking-wide text-emerald-900/80 dark:text-emerald-100/70">
+            © 2024 The Botanical Editorial. Cultivating elegance.
+        </div>
+</footer>
+</body></html>

@@ -1,0 +1,21 @@
+# Blueprint for Render: https://render.com/docs/blueprint-spec
+# After push, connect repo in Render → New → Blueprint, or create Web Service manually with the same commands.
+#
+# Set these in the Render dashboard (Environment):
+#   MONGODB_URI      — MongoDB Atlas connection string (see below)
+#   FRONTEND_URL     — production URL of the Next app, e.g. https://your-app.vercel.app (must match exactly for CORS)
+#   JWT_ACCESS_SECRET / JWT_REFRESH_SECRET — long random strings (≥16 chars)
+#
+# Note: free-tier disk is ephemeral; uploaded images in UPLOAD_DIR are lost on restart unless you add external storage later.
+
+services:
+  - type: web
+    name: plant-shop-api
+    runtime: node
+    plan: free
+    buildCommand: corepack enable && corepack prepare pnpm@10.12.1 --activate && pnpm install --frozen-lockfile && pnpm build:api
+    startCommand: pnpm --filter api start:prod
+    healthCheckPath: /api/docs
+    envVars:
+      - key: NODE_ENV
+        value: production

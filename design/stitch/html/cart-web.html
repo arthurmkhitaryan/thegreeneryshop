@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Your Garden | The Botanical Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#d9eaa3",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e3e2df",
+              "on-background": "#1b1c1a",
+              "secondary-container": "#d6e7a1",
+              "on-tertiary-container": "#f49673",
+              "surface-container-low": "#f4f4f0",
+              "surface-dim": "#dbdad6",
+              "secondary-fixed-dim": "#bdce89",
+              "on-error-container": "#93000a",
+              "outline": "#727973",
+              "inverse-on-surface": "#f2f1ed",
+              "surface-container-lowest": "#ffffff",
+              "primary": "#173124",
+              "on-primary-container": "#98b5a3",
+              "background": "#faf9f5",
+              "tertiary-container": "#6f2e13",
+              "primary-fixed": "#ccead6",
+              "on-tertiary-fixed": "#380d00",
+              "inverse-surface": "#2f312e",
+              "surface-container": "#efeeea",
+              "on-surface": "#1b1c1a",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "error": "#ba1a1a",
+              "on-tertiary-fixed-variant": "#763317",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed-variant": "#324c3e",
+              "secondary": "#56642b",
+              "surface-tint": "#496455",
+              "tertiary": "#521801",
+              "surface-container-high": "#e9e8e4",
+              "surface": "#faf9f5",
+              "primary-fixed-dim": "#b0cdbb",
+              "on-secondary-container": "#5a682f",
+              "surface-bright": "#faf9f5",
+              "on-secondary-fixed": "#161f00",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#ffb59a",
+              "inverse-primary": "#b0cdbb",
+              "surface-variant": "#e3e2df",
+              "outline-variant": "#c2c8c2",
+              "on-primary-fixed": "#062014",
+              "tertiary-fixed": "#ffdbcf",
+              "primary-container": "#2d4739"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-950/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<a class="text-2xl font-serif italic tracking-tight text-emerald-950 dark:text-emerald-50" href="#">The Botanical Editorial</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300 font-sans text-sm uppercase tracking-widest" href="#">Collections</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300 font-sans text-sm uppercase tracking-widest" href="#">Care Guides</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300 font-sans text-sm uppercase tracking-widest" href="#">Journal</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-950 dark:hover:text-white transition-colors duration-300 font-sans text-sm uppercase tracking-widest" href="#">About</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-emerald-900 dark:text-emerald-500 scale-100 active:scale-95 transition-transform" data-icon="shopping_bag">shopping_bag</button>
+<button class="material-symbols-outlined text-emerald-900 dark:text-emerald-500 scale-100 active:scale-95 transition-transform" data-icon="person">person</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-screen-2xl mx-auto min-h-screen">
+<header class="mb-16">
+<h1 class="text-5xl md:text-7xl font-serif text-primary tracking-tight mb-4">Your Garden</h1>
+<p class="text-lg text-on-surface-variant font-body">Refining your selection of living art.</p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Shopping Cart Items -->
+<div class="lg:col-span-8 flex flex-col gap-12">
+<!-- Cart Item 1: Fiddle Leaf Fig -->
+<div class="group flex flex-col md:flex-row gap-8 pb-12 items-center md:items-start">
+<div class="relative w-full md:w-64 h-80 overflow-hidden rounded-lg bg-surface-container-low shrink-0">
+<img alt="Fiddle Leaf Fig" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Stunning architectural Fiddle Leaf Fig plant with large violin-shaped leaves in a minimalist ceramic pot, soft natural lighting from a window." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeOMzmINTD8LsC0FixIFBup3jKUCQ3KrcA-dgsZ0Iwm9LmCvxZ34utT8omLQLeoXqS_cm3DYXUi5M71ySBtwjHiiCvpOBQocKxNkmbkp-P4LsKT1BSKTdtb8dR_BYrZOaK1tbYTnjpt5blJIEAPxuD65jRgozpbLJBHcXzOApHytaTKbCDzdyHXOOfCxHcrvqFDoM88u7rNTvFqi1iMh23wPCg2Oll86wY-Dm3x_AGXIxwEmTjF1BZc-LB3i2bpSU7N_AaiG6D6Hc"/>
+</div>
+<div class="flex flex-col justify-between flex-grow py-2 text-center md:text-left">
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="text-3xl font-serif text-primary">Fiddle Leaf Fig</h3>
+<p class="text-2xl font-serif text-tertiary">$145.00</p>
+</div>
+<p class="text-on-surface-variant text-sm font-medium uppercase tracking-wider">Ficus Lyrata • Extra Large</p>
+<p class="text-secondary text-sm italic mt-2">Nurtured for 3 years. Includes signature clay pot.</p>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between mt-8 gap-6">
+<div class="flex items-center self-center md:self-start bg-surface-container-low rounded-full px-4 py-2 w-fit">
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="remove">remove</button>
+<span class="px-6 font-medium text-lg min-w-[3rem] text-center">1</span>
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="add">add</button>
+</div>
+<button class="flex items-center gap-2 text-outline-variant hover:text-error transition-all self-center md:self-end text-sm font-medium uppercase tracking-widest">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Cart Item 2: Monstera Deliciosa -->
+<div class="group flex flex-col md:flex-row gap-8 pb-12 items-center md:items-start">
+<div class="relative w-full md:w-64 h-80 overflow-hidden rounded-lg bg-surface-container-low shrink-0" style="border-radius: 3rem 1rem 3rem 1rem;">
+<img alt="Monstera Deliciosa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Lush Monstera Deliciosa plant with iconic split leaves, vibrant deep green color, positioned in an elegant terracotta vessel against a cream wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk2k7-ot41-xh_eZ50G8u7hp53-m31xoiwNU2b5lSVXBTdO0_l9ZXXZmLR8HlSEzr8vf9rztCpR9_6L0ZqDbWgBOqnH6CgYh4AI2Q8tgIp6BwMkJNhFMW8G-BBZ6Ojlqh9HIl32BxBDao96xdPfMJ-Y7VjCWaCKUAMBIZ8xYCJE7ZLAV8b1uYXm5atgRLC4k6fNrt7nxA-9tQK4uIhg6i28BMsUiKN37Kpm3bE791_BKMBOA3Kzh4HjiVyZQBL-zHbwepMEQBbTYE"/>
+</div>
+<div class="flex flex-col justify-between flex-grow py-2 text-center md:text-left">
+<div class="space-y-2">
+<div class="flex justify-between items-start">
+<h3 class="text-3xl font-serif text-primary">Monstera Deliciosa</h3>
+<p class="text-2xl font-serif text-tertiary">$85.00</p>
+</div>
+<p class="text-on-surface-variant text-sm font-medium uppercase tracking-wider">Swiss Cheese Plant • Large</p>
+<p class="text-secondary text-sm italic mt-2">Sun-loving, heart-shaped foliage. Prefers humidity.</p>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between mt-8 gap-6">
+<div class="flex items-center self-center md:self-start bg-surface-container-low rounded-full px-4 py-2 w-fit">
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="remove">remove</button>
+<span class="px-6 font-medium text-lg min-w-[3rem] text-center">2</span>
+<button class="material-symbols-outlined text-outline hover:text-primary transition-colors" data-icon="add">add</button>
+</div>
+<button class="flex items-center gap-2 text-outline-variant hover:text-error transition-all self-center md:self-end text-sm font-medium uppercase tracking-widest">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+                                Remove
+                            </button>
+</div>
+</div>
+</div>
+<!-- Recommendation Section (Asymmetric Grid) -->
+<div class="mt-8 p-12 bg-surface-container-low rounded-xl">
+<h4 class="font-serif text-2xl text-primary mb-8">Complementary Specimens</h4>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4">
+<div class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="Minimalist potting soil in a branded linen bag on a rustic wooden table with gardening tools." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgo4Rlh8b9SkxPhlnGkA2rw2w6L0U-cso7PrWaHZhwgGycv3icWcay0whfEiSb8dJKAr0QW0D715XFhj1OlP-OhfyqgbsneLP9MIVDVG4KXqS99MIpvBtcVatAcDKG5WXfDng0ll8rLYfzlLK7JX7Kty_eLjHyAzp5VWsbt15-amlrYP9v-vOOLTXs6IPajIVkKDm24e6LG9MEtUs80spLr9eV30lQR-nyY4EfVJ9Oz_OdL3-SonnJMnu3bEnjd98rr90tNY8Q-io"/>
+</div>
+<div>
+<p class="font-medium text-primary">Organic Soil Mix</p>
+<p class="text-sm text-on-surface-variant">$24.00</p>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<div class="aspect-square bg-surface-container-lowest rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="High-end copper misting bottle for plants with delicate water droplets on the surface, soft morning light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbcOrKyt3ASMIenUlJJ1Iin-1R1Gl_q-2s9FdUqqKc8FQDtKpfEan_fvLWuRVPXAcMoixWp1eXY-LvQDglwTA-EXQByG6EQHQyM8zyVbCIsqrEqZZH-68zORYBUCqsHd9ouWNzLLYVjhZ6SOQo12AU9rX4yE0s0YaHUn6Z5Uff2ojjgwIp0tyLoculOHteoVSOuBAvF1UFBxMbc8gwCuLrJvshyT5oc0b6GfhsDKcLJzGpiMkB-VYxf2kziZqVPQNid0Zd5JLu5zI"/>
+</div>
+<div>
+<p class="font-medium text-primary">Copper Mister</p>
+<p class="text-sm text-on-surface-variant">$38.00</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Order Summary Sticky Card -->
+<aside class="lg:col-span-4 sticky top-32">
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-[0_10px_30px_rgba(27,28,26,0.03)] flex flex-col gap-8">
+<h2 class="text-3xl font-serif text-primary border-b border-surface-container pb-6">Order Summary</h2>
+<div class="space-y-4">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm uppercase tracking-widest">Subtotal</span>
+<span class="font-medium text-on-surface">$315.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm uppercase tracking-widest">Shipping</span>
+<span class="font-medium text-on-surface">$12.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="text-sm uppercase tracking-widest">Estimated Tax</span>
+<span class="font-medium text-on-surface">$25.20</span>
+</div>
+</div>
+<div class="border-t border-surface-container-high pt-6 flex justify-between items-end">
+<span class="font-serif text-2xl text-primary">Total</span>
+<div class="text-right">
+<span class="block text-3xl font-serif text-tertiary">$352.20</span>
+<span class="text-[10px] text-outline uppercase tracking-tighter">Currency in USD</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 mt-4">
+<button class="w-full py-5 px-8 rounded-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-medium text-center uppercase tracking-widest text-sm hover:opacity-90 transition-all shadow-md active:scale-[0.98]">
+                            Proceed to Checkout
+                        </button>
+<button class="w-full py-5 px-8 rounded-full bg-surface-container-high text-on-surface font-medium text-center uppercase tracking-widest text-sm hover:bg-surface-container-highest transition-all">
+                            Continue Browsing
+                        </button>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg space-y-3">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+<p class="text-xs font-medium leading-relaxed">Each plant is shipped in our sustainable, temperature-controlled "Breathe-Easy" packaging.</p>
+</div>
+</div>
+</div>
+<div class="mt-8 flex flex-col gap-4 px-4">
+<p class="text-xs text-on-surface-variant text-center leading-loose italic">
+                        "The presence of a single plant can change the frequency of a room."
+                    </p>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-stone-100 dark:bg-stone-900">
+<div class="flex flex-col md:flex-row justify-between items-start px-12 py-16 gap-8 w-full max-w-screen-2xl mx-auto">
+<div class="flex flex-col gap-6">
+<span class="font-serif text-lg text-emerald-950 dark:text-emerald-50">The Botanical Editorial</span>
+<p class="font-sans text-sm tracking-wide text-emerald-900/80 dark:text-emerald-100/70 max-w-xs leading-relaxed">
+                    © 2024 The Botanical Editorial. Cultivating elegance through living design and curated care guides.
+                </p>
+</div>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<div class="flex flex-col gap-4">
+<span class="text-xs font-bold uppercase tracking-widest text-emerald-900">Support</span>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Privacy Policy</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-xs font-bold uppercase tracking-widest text-emerald-900">Partners</span>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Wholesale</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Designers</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-xs font-bold uppercase tracking-widest text-emerald-900">Community</span>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Journal</a>
+<a class="text-emerald-800/60 dark:text-emerald-200/50 hover:text-emerald-950 dark:hover:text-white transition-all text-sm" href="#">Contact</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

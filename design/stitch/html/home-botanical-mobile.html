@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#b0cdbb",
+              "surface-container-high": "#e9e8e4",
+              "background": "#faf9f5",
+              "surface-variant": "#e3e2df",
+              "tertiary-fixed-dim": "#ffb59a",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#5a682f",
+              "on-background": "#1b1c1a",
+              "inverse-primary": "#b0cdbb",
+              "on-tertiary-container": "#f49673",
+              "on-error-container": "#93000a",
+              "surface-bright": "#faf9f5",
+              "surface": "#faf9f5",
+              "surface-container": "#efeeea",
+              "error": "#ba1a1a",
+              "primary": "#173124",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffdbcf",
+              "tertiary": "#521801",
+              "surface-container-highest": "#e3e2df",
+              "on-primary": "#ffffff",
+              "tertiary-container": "#6f2e13",
+              "primary-container": "#2d4739",
+              "on-primary-container": "#98b5a3",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#324c3e",
+              "on-tertiary": "#ffffff",
+              "outline": "#727973",
+              "secondary-fixed": "#d9eaa3",
+              "secondary-fixed-dim": "#bdce89",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#ccead6",
+              "outline-variant": "#c2c8c2",
+              "surface-tint": "#496455",
+              "on-surface": "#1b1c1a",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed": "#062014",
+              "on-tertiary-fixed-variant": "#763317",
+              "inverse-surface": "#2f312e",
+              "secondary": "#56642b",
+              "surface-container-low": "#f4f4f0",
+              "on-secondary-fixed": "#161f00",
+              "on-tertiary-fixed": "#380d00",
+              "secondary-container": "#d6e7a1",
+              "inverse-on-surface": "#f2f1ed",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "on-error": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #faf9f5; color: #1b1c1a; }
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-header { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .hero-gradient { background: linear-gradient(135deg, #173124 0%, #2d4739 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#faf9f5]/80 dark:bg-[#1b1c1a]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#e3e2df]/50 transition-colors rounded-full flex items-center justify-center scale-95 duration-300">
+<span class="material-symbols-outlined text-[#2D4739] dark:text-[#d6e7a1]">search</span>
+</button>
+</div>
+<h1 class="text-xl font-semibold text-[#2D4739] dark:text-[#faf9f5] font-noto-serif italic tracking-wide">The Botanical Editorial</h1>
+<div class="flex items-center">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-outline-variant/20 hover:bg-[#e3e2df]/50 transition-colors scale-95 duration-300 cursor-pointer">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a smiling woman with natural lighting and soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfdiUqKjwPo3T2aj6JYwu882MEk8xG4G84hZ-h445WoGup2xZ7suLjOSQxxsvZnrc38nSkKFrkxTYH1NxhXXngxxVFRYeKuPiMUMIo8PqSF_OuHM3tkplUBkURCsdBeS9kEYTNJ42OqCylRNEilx0Zr1jheINLPTy_cVz__zaI6XYrErmbPjH0ZPEIhCqXu8wrUETpR6uTn7d-Z8J4TtvG6BGFnseHg1vC6sy0viLK-hun_E0hXKBiPTVj-aqU-cYXmVsTsj-56LI"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="px-6 mb-16">
+<div class="relative w-full h-[618px] rounded-xl overflow-hidden flex items-center hero-gradient group">
+<div class="absolute inset-0 opacity-40">
+<img alt="Spring Collection Background" class="w-full h-full object-cover mix-blend-overlay scale-105 group-hover:scale-100 transition-transform duration-[2000ms]" data-alt="Lush botanical garden filled with diverse green plants and soft dappled sunlight filtering through leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhf4J_MBjd4js-IaN40GtlycjSECkrVkhFIPCesv_ZVpKkU11N5appWiyENrTi9oYc_PJVbmYa2RjyMSxaFX0QNtWfPrTOq7cPcbEpntTlu6SWXt1xzwhYzVe_0Puo_bldPNKBwPx7HlTPspZhCsKf1Tf7sj3F2FyddHRmO7tGoYgdgM2SHwAzguSWrkCFb14bedInpakPQ8D25Io_70ovPsCXLpP6aR668Vgb4lw-z91Vr9yncR8Etl1TNg_QHudPilujmszXzUA"/>
+</div>
+<div class="relative z-10 px-12 max-w-2xl">
+<span class="text-secondary-container font-medium tracking-[0.2em] uppercase text-xs mb-4 block">Seasonal Edit</span>
+<h2 class="text-5xl md:text-7xl font-noto-serif text-on-primary mb-6 leading-tight italic">Spring Collection</h2>
+<p class="text-on-primary-container text-lg mb-8 font-light max-w-md">Curated life for your living space. Discover our new arrivals of rare ferns and vibrant flowering botanicals.</p>
+<button class="bg-gradient-to-r from-primary to-primary-container text-on-primary rounded-full px-8 py-4 font-medium hover:scale-105 transition-transform duration-300">
+                        Explore Collection
+                    </button>
+</div>
+<div class="absolute bottom-8 left-12 flex gap-2">
+<div class="w-12 h-1 bg-on-primary rounded-full"></div>
+<div class="w-4 h-1 bg-on-primary/30 rounded-full"></div>
+<div class="w-4 h-1 bg-on-primary/30 rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- Popular Categories: Asymmetric Grid -->
+<section class="px-6 mb-20">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h3 class="text-3xl font-noto-serif text-primary italic">Popular Categories</h3>
+<div class="h-0.5 w-12 bg-secondary mt-2"></div>
+</div>
+<a class="text-secondary font-medium text-sm hover:underline underline-offset-4" href="#">View Directory</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Succulents -->
+<div class="md:col-span-4 bg-surface-container-low rounded-lg p-8 flex flex-col justify-between group cursor-pointer hover:bg-surface-container transition-colors duration-500">
+<div>
+<h4 class="text-2xl font-noto-serif mb-2">Succulents</h4>
+<p class="text-secondary text-sm opacity-70">Resilient and sculptural forms for any desk.</p>
+</div>
+<div class="relative h-64 mt-4 overflow-hidden rounded-lg">
+<img alt="Succulents" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Group of various small succulents in terracotta pots with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrFvPlwey7tm4RqteBUZA69H8INNnj-Je-0Q2ciCWzJdJiXlfzWwyEdLTwEBLGdEgnC5jJMNf99BVJNKXLL_njuRXLxKlMGYVBZcz2aL-JQdYr71ropMS16kssZLCNUkK6y4Ei9juaB6WeM7hZRDveiYUBhZLH5x8XYXU6ffE9_fOFM1vl2i-t2Nbpuzkcby055UlXX9FhEnk2JR0iqRPxIr5PdpKpcdFLezqN4wYD_898hkqR333KhLKVbRkJdGS1qEJzgBJSOi8"/>
+</div>
+</div>
+<!-- Indoor Trees -->
+<div class="md:col-span-5 bg-surface-container-low rounded-lg p-8 flex flex-col justify-between group cursor-pointer hover:bg-surface-container transition-colors duration-500">
+<div class="relative h-[28rem] mb-4 overflow-hidden rounded-lg">
+<img alt="Indoor Trees" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Large Fiddle Leaf Fig tree in a minimalist room with bright window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0zHiEAoifknzRfRt2hz4CpqxKQTW0evdO0phsgsjQLpTxVlGPIHi12efZqs1zpmgMIGQwbXZKFDkGlVs7PQpp6yqjdEnHAlgiMbCPCEqLTSWkz2gFTpk2QYAr5dmds7y3Alskg7NI5mBIXR0UFipiy77BmwwEcFbzxsWiXnIAUOQ0wH4FXDTULGgeMDRdQu1p90hwEfScspZlWsVbmnmkS6wxLNYfbROcZMZD-Di-3hjLhwdTajKdmzSjNzEemzAkq7Gmjqh1Udc"/>
+</div>
+<div>
+<h4 class="text-2xl font-noto-serif mb-2">Indoor Trees</h4>
+<p class="text-secondary text-sm opacity-70">Dramatic vertical statements for your sanctuary.</p>
+</div>
+</div>
+<!-- Flowering Plants -->
+<div class="md:col-span-3 flex flex-col gap-6">
+<div class="flex-1 bg-surface-container-low rounded-lg p-6 group cursor-pointer hover:bg-surface-container transition-colors duration-500">
+<h4 class="text-xl font-noto-serif mb-2">Flowering</h4>
+<div class="h-32 overflow-hidden rounded-lg mb-4">
+<img alt="Flowering Plants" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Elegant white peace lily flower with deep green leaves in soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtqbkw3-n2WcbUOZ82ypeJRtq7lchbNgsmyPNDDt3_t0WPvSrTfhWTE_e-LQqaXQz2MTfL-NA_BRIoreUBuvEtgefe14DjA_IbZMyO69wUkdI848KVfuU6SS5G905JjT5CuHOfDMYypPpivSP_IHAP0SHQxXj4V9hMfuQTYFWZsZgchhu4OkMJ-MEASbNBitjnSQbvGorqA02k9KK2c691-f2XukrnF78nOmBPthIxxe2AWAbjUmpELQvWd6Vd5Qmaq3sOfK8JZRA"/>
+</div>
+<span class="text-tertiary text-xs font-semibold tracking-widest uppercase">New Arrivals</span>
+</div>
+<div class="flex-1 bg-primary text-on-primary rounded-lg p-6 flex flex-col justify-center items-center text-center gap-4">
+<span class="material-symbols-outlined text-4xl text-secondary-container">eco</span>
+<p class="text-sm font-light">Join our green community for care tips &amp; exclusive early access.</p>
+<button class="text-xs border-b border-on-primary/30 pb-1 hover:border-on-primary transition-colors">Join Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Now: Horizontal Scroll -->
+<section class="mb-20 overflow-hidden">
+<div class="px-6 flex justify-between items-center mb-8">
+<h3 class="text-3xl font-noto-serif text-primary italic">Trending Now</h3>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container-highest/50 flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-highest/50 flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto no-scrollbar px-6 pb-8 snap-x">
+<!-- Plant Card 1 -->
+<div class="min-w-[320px] snap-start group">
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Monstera Deliciosa" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a vibrant green Monstera Deliciosa leaf with natural holes and water droplets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7M7Xf6vewopN4HvcWwfGQsUQQ0UJm41ZS6WCqKAvEg0FNHqR2xwoS5-1IGjKMC560oyK00zch8sX4U1Qu7tA6nhfVn0ZQJFWj54ubl4zhN2xiYfZxePIBO1Wfv6vweBLIHMiIiys-Q2bw4Bi5uqVJ4c4v-Gw0qWpM02Xaj9h5tsRN5LCVGSe2xICapbheG2zjnk_dVTqg5dIsavcrt80OlXtGhPsA3sBIowcq5J_MfLCYLUx_Vcco989ZwWLtjLOAsUO8cWjR2GQ"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="text-lg font-medium text-on-surface">Monstera Deliciosa</h5>
+<p class="text-secondary text-sm">Large • Easy Care</p>
+</div>
+<span class="text-tertiary font-semibold">$48.00</span>
+</div>
+</div>
+<!-- Plant Card 2 -->
+<div class="min-w-[320px] snap-start group">
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Snake Plant" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Vertical Sansevieria snake plant in a modern grey ceramic pot against a white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDZPe3K59_qDW1J3NX7jDEYewCisqyHTLmO7e4zX2M2niPHNlkJsr4q1JnW4zW4wWbiZ3xgHx5daquWNOIA-uQEeNIULYtcXLJms7PVf9mhlzjEe5ltnJ0SZtvtfGctS89W8xQbWNvVMMhLfA_IDWU5D_NACMA_Er0laTobipHxTJUKJdop88z2ENHafhRsT29NIfdR3Y41KMWRcAqLg_ucyuH14xwIoo2uARb7z83cykEnu56kb1Lm08EajFM2latgcUEnWvPsT0"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="text-lg font-medium text-on-surface">Snake Plant Zeylanica</h5>
+<p class="text-secondary text-sm">Medium • Low Light</p>
+</div>
+<span class="text-tertiary font-semibold">$32.00</span>
+</div>
+</div>
+<!-- Plant Card 3 -->
+<div class="min-w-[320px] snap-start group">
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Calathea Orbifolia" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Calathea Orbifolia plant with wide silver-green striped leaves in a soft focus indoor setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARIUVBN_cssIkxGth1U1vwHF73NrMEaGhfvBdAUevVJecJHJ8cjc6ajAQAG_V5aaG7EsugY6_vPaLDqylkI67hU0cbPf8IWfrt0fdR9lR3nYXC1asfb6mbo5z2sqLegXaBR1RAdbu3KCYSCwX_JmP4wFqw9t4OW10psNt0XlIUqmP1l5s5gHiFart2UkUgrEej_wORviZZw5PuyLEk4wB19Lp0l0-c-Z56NdFerdhqHQQorBZNJ1zqGn-AXdDpZ2xuxknYCi9JgyY"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="text-lg font-medium text-on-surface">Calathea Orbifolia</h5>
+<p class="text-secondary text-sm">Small • High Humidity</p>
+</div>
+<span class="text-tertiary font-semibold">$24.00</span>
+</div>
+</div>
+<!-- Plant Card 4 -->
+<div class="min-w-[320px] snap-start group">
+<div class="relative aspect-[4/5] rounded-lg overflow-hidden mb-4 bg-surface-container-low">
+<img alt="Bird of Paradise" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stunning Bird of Paradise plant with large sculptural leaves in a bright sunlit corner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVJ4oLhAj3zsHtre3knfUFXtFnRydXwKg8UKHQQOxfBE6nfUPY_ejOadltdEwMAl6aOt2AHmQhubYs5pnBKsD1rYyPJArkWmrq6MW-gVc1BCO3PjU-lg6qRTQdaBluMqb6ahMkL5aTSv4rmCWUxEuCmWNK2QAHdT-yU92Z4Ji-d8V2EG5tBmVIXC2fPWlKkznocA8QswIfh0nClXZ7Pqi04JBaoN4suJBcCmOkeIqnWL9nakxfw449G4xNX3yhj9_kFFZnw_nnbok"/>
+<button class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h5 class="text-lg font-medium text-on-surface">Bird of Paradise</h5>
+<p class="text-secondary text-sm">XL • Direct Sun</p>
+</div>
+<span class="text-tertiary font-semibold">$85.00</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Editorial -->
+<section class="px-6 mb-20">
+<div class="bg-surface-container-low rounded-xl p-12 md:p-20 relative overflow-hidden flex flex-col md:flex-row items-center gap-12">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-container opacity-20 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+<div class="flex-1 z-10">
+<h3 class="text-4xl md:text-5xl font-noto-serif text-primary italic mb-6">The Journal</h3>
+<p class="text-secondary mb-8 text-lg font-light leading-relaxed">Weekly insights on urban gardening, plant care rituals, and interior styling with nature.</p>
+<div class="flex gap-4">
+<input class="bg-surface-container-lowest border-none rounded-full px-6 py-3 flex-1 focus:ring-1 focus:ring-primary/20 outline-none text-sm" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-on-primary rounded-full px-8 py-3 font-medium hover:bg-primary-container transition-colors shadow-lg shadow-primary/10">Subscribe</button>
+</div>
+</div>
+<div class="flex-1 w-full md:w-auto relative aspect-square rounded-lg overflow-hidden rotate-2 hover:rotate-0 transition-transform duration-700">
+<img alt="Botanical Journal" class="w-full h-full object-cover" data-alt="Hands holding an open botanical sketchbook with leaf illustrations and green textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFKBKpAmFYK4E07uJSeRHGM6u8w8ylF4nJ-HS22wKEjpaGeP45iGXE9EFX_juGr25mfgtDkFN62Li0cj8erfq8PYYfmC41BdIRiMisKBzxcjdmsBKA49sG2t0ak-oaEmyiR98wwYS4sNmYmlUumxtRV7IKWp-W1xUaUWFjBLtbvkdxA84A_mwN-J0u2yyA7E1aYwtkIdK4VhrjG93bjd5Avie4f9rBK7_9_uYEda5sDJDbiarZ8YEB0d2PwsJt2rhZQvE9NwGZ2s0"/>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-[#faf9f5]/90 dark:bg-[#1b1c1a]/90 backdrop-blur-md rounded-t-[3rem] shadow-[0_-10px_30px_rgba(27,28,26,0.05)] flex justify-around items-center px-4 pb-8 pt-4">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#d6e7a1] dark:bg-[#2D4739] text-[#173124] dark:text-[#faf9f5] rounded-full px-6 py-2 Active: scale-90 transition-transform duration-500" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_max</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest mt-1">Home</span>
+</a>
+<!-- Catalog -->
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined">potted_plant</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest mt-1">Catalog</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest mt-1">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-[#56642b] dark:text-[#c2c8c2] opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-plus-jakarta text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-lg hover:scale-110 active:scale-95 transition-all z-40 group">
+<span class="material-symbols-outlined text-3xl">chat_bubble</span>
+<span class="absolute right-16 bg-white py-2 px-4 rounded-full text-xs text-primary font-bold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-sm border border-outline-variant/10">Ask a Plant Expert</span>
+</button>
+</body></html>

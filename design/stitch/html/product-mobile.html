@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#b0cdbb",
+              "surface-container-high": "#e9e8e4",
+              "background": "#faf9f5",
+              "surface-variant": "#e3e2df",
+              "tertiary-fixed-dim": "#ffb59a",
+              "error-container": "#ffdad6",
+              "on-secondary-container": "#5a682f",
+              "on-background": "#1b1c1a",
+              "inverse-primary": "#b0cdbb",
+              "on-tertiary-container": "#f49673",
+              "on-error-container": "#93000a",
+              "surface-bright": "#faf9f5",
+              "surface": "#faf9f5",
+              "surface-container": "#efeeea",
+              "error": "#ba1a1a",
+              "primary": "#173124",
+              "on-primary": "#ffffff",
+              "tertiary-fixed": "#ffdbcf",
+              "tertiary": "#521801",
+              "surface-container-highest": "#e3e2df",
+              "on-primary": "#ffffff",
+              "tertiary-container": "#6f2e13",
+              "primary-container": "#2d4739",
+              "on-primary-container": "#98b5a3",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#324c3e",
+              "on-tertiary": "#ffffff",
+              "outline": "#727973",
+              "secondary-fixed": "#d9eaa3",
+              "secondary-fixed-dim": "#bdce89",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#ccead6",
+              "outline-variant": "#c2c8c2",
+              "surface-tint": "#496455",
+              "on-surface": "#1b1c1a",
+              "on-surface-variant": "#424844",
+              "on-primary-fixed": "#062014",
+              "on-tertiary-fixed-variant": "#763317",
+              "inverse-surface": "#2f312e",
+              "secondary": "#56642b",
+              "surface-container-low": "#f4f4f0",
+              "on-secondary-fixed": "#161f00",
+              "on-tertiary-fixed": "#380d00",
+              "secondary-container": "#d6e7a1",
+              "inverse-on-surface": "#f2f1ed",
+              "on-secondary-fixed-variant": "#3e4c16",
+              "on-error": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-noto-serif { font-family: 'Noto Serif', serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-[#faf9f5]/80 dark:bg-[#1b1c1a]/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#e3e2df]/50 transition-colors rounded-full scale-95 duration-300">
+<span class="material-symbols-outlined text-[#2D4739]" data-icon="arrow_back">arrow_back</span>
+</button>
+</div>
+<div class="text-xl font-semibold text-[#2D4739] dark:text-[#faf9f5] font-noto-serif italic tracking-wide">
+            The Botanical Editorial
+        </div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-[#e3e2df]/50 transition-colors rounded-full scale-95 duration-300">
+<span class="material-symbols-outlined text-[#2D4739]" data-icon="search">search</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant/20">
+<img alt="User Profile" data-alt="close-up portrait of a smiling woman with soft natural lighting and a clean minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3yllX-Af9VL1O3ApV0a2rbL_KLxXkjW9WvrSSzClH0eVO-UEjf3ZZArDiioPPjB17bnsDrw3FNta_KzBos5hJAhU36nSBepOmLPxud8v2jeNxeIKBIF8aLjE5kItc-s-DhxoaxvO_A_x4yxcX7sY-RVaJSkRHfRMr3fz6uaRd4UyC7Ixid2kxBz_zupbZoiXKwU9GmDbld-PS_GEDCGl-jZSP6yF8Hca39i5YDKc7OYlBqUiV62OSf3yp7iImthM9hZe51IvfOEE"/>
+</div>
+</div>
+</nav>
+<main class="pt-20 pb-32">
+<!-- Hero Gallery Section (Asymmetric Layout) -->
+<section class="px-6 mb-12">
+<div class="grid grid-cols-12 gap-4 lg:gap-6">
+<div class="col-span-12 md:col-span-8 relative">
+<img alt="Fiddle Leaf Fig" class="w-full h-[500px] object-cover rounded-tl-[4rem] rounded-br-[4rem] shadow-sm" data-alt="dramatic close-up of a vibrant green Fiddle Leaf Fig plant with large violin-shaped leaves in a bright sunlit minimalist interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWL5kVCoLgtcfkQdJ8Y78e1d0FWWso-_beCUmEy7gX_8ZUd1eTJgW1C4ppZaYpJkwZKCqEHkNLBWVIdR30hyFktesBMbAygNFpjeVkgCay7bkWx-7iqUJ2NSZI2ZV2v3dz28__44kLaknWcdZDnaTJt5PGxA-pvQTzpY0RSOYPR33DoZw6O512_VaGZdyrHr1345IJhboQRRgqLNNwo11-PjHqik7-OcV4fqIhR2zv7MDvqbSsKyhUI0O5kZ83f2-E5g_0awFkkiw"/>
+<div class="absolute bottom-6 left-6 bg-surface/90 backdrop-blur-md px-6 py-3 rounded-full">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary">Premium Foliage</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 flex flex-col gap-4 lg:gap-6">
+<img alt="Leaf Detail" class="w-full h-[238px] object-cover rounded-tr-[3rem] rounded-bl-[3rem]" data-alt="macro photography of a single fiddle leaf fig leaf showing intricate vein patterns and deep green texture with soft bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABdPvMd_Bla3iq0bpcs_msahKUJ9NiClowRSjJj4G9HmmZmhojAHU973oYkMrt6eSxJhSa5ZWPMMsAzN6d5AFRoLYaWSSYg05SjaLeeiu1ymF5N5WT8e6ahz4FOa1B-Y5bKT_NYp4jbnjgUWAcm2W5iZu1KL5_1dEcm6JyjyQ5D8oSJ9dFoWIveudrp6-DTsyokpKC1OFpYeI9IuE6xRUH0XEnCgpn2-pko92XVXqMCz8hubtd29A685VMBA6YJJHCeAg7rdI-3Ak"/>
+<img alt="Plant in Interior" class="w-full h-[238px] object-cover rounded-xl" data-alt="A tall Fiddle Leaf Fig standing elegantly in a terracotta pot in the corner of a high-end minimalist living room with warm wooden floors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBQ22aPD0QedLM7q5CKkjFpXAs6ClWCRL6pw7k8LAs7b6zhi-PdTcY5ilw5HqXnBJAwSI6kes_86LifFQk6TSoWu4kLqdTHSe9bG60rr4-2jdMh9-KUAx0wRtRatJgs2uQVMHwwgKRXXLO2iDnpuL1Bw9KtgOW9R2hr27Nfn8zXqIzkYC6EEwLQKPSlc2AD8Gt_bNIaoAUuDsPieyG83b1cw3uMcdBMnYFUshzcbbn0JI7lbjNTogKN7hJ6gbal-R5nPUR4IO1UmM"/>
+</div>
+</div>
+</section>
+<!-- Product Heading Section -->
+<section class="px-6 mb-16 max-w-5xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="text-6xl md:text-8xl font-noto-serif italic text-primary leading-tight tracking-tight mb-4">
+                        Fiddle Leaf Fig
+                    </h1>
+<div class="flex items-center gap-4 text-secondary">
+<span class="font-label text-sm uppercase tracking-widest">Ficus Lyrata</span>
+<div class="w-1.5 h-1.5 rounded-full bg-secondary/30"></div>
+<span class="font-label text-sm uppercase tracking-widest">West African Origin</span>
+</div>
+</div>
+<div class="text-right">
+<p class="text-tertiary text-4xl font-noto-serif mb-2">$124.00</p>
+<p class="text-on-surface-variant text-sm font-label">Includes Ceramic Pot</p>
+</div>
+</div>
+</section>
+<!-- Description & Bento Grid Care Instructions -->
+<section class="px-6 mb-16 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<!-- Description (Text Column) -->
+<div class="lg:col-span-1 space-y-8">
+<h3 class="text-2xl font-noto-serif italic text-primary border-b border-outline-variant/20 pb-4">The Narrative</h3>
+<p class="text-on-surface-variant leading-relaxed font-body text-lg">
+                        The Fiddle Leaf Fig is the quintessential architectural plant. Known for its large, sculptural leaves that resemble a violin, this specimen brings a sense of grand design and living art to any interior space. 
+                    </p>
+<p class="text-on-surface-variant leading-relaxed font-body text-lg">
+                        Sourced from the tropical lowlands of Western Africa, our Lyrata specimens are acclimated for home environments, ensuring a smooth transition into your personal conservatory.
+                    </p>
+</div>
+<!-- Care Instructions (Bento Style) -->
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="wb_sunny">wb_sunny</span>
+<h4 class="text-xl font-noto-serif italic text-primary mb-2">Light Requirements</h4>
+<p class="text-on-surface-variant font-body">Thrives in bright, filtered light. Avoid direct afternoon sun which may scorch the delicate broad leaves.</p>
+</div>
+</div>
+<div class="bg-secondary-container p-10 rounded-xl flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-on-secondary-container text-4xl mb-6" data-icon="water_drop">water_drop</span>
+<h4 class="text-xl font-noto-serif italic text-on-secondary-container mb-2">Hydration Rhythm</h4>
+<p class="text-on-secondary-container font-body">Water only when the top two inches of soil are dry. Mist weekly to replicate tropical humidity.</p>
+</div>
+</div>
+<div class="bg-surface-container-highest p-10 rounded-xl md:col-span-2 flex flex-col md:flex-row gap-8 items-center">
+<div class="md:w-1/2">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="filter_vintage">filter_vintage</span>
+<h4 class="text-xl font-noto-serif italic text-primary mb-2">Soil &amp; Nutrition</h4>
+<p class="text-on-surface-variant font-body">Use a well-draining, peat-based potting mix. Feed with organic liquid fertilizer during the spring and summer growing seasons for optimal leaf expansion.</p>
+</div>
+<div class="md:w-1/2">
+<img alt="Soil detail" class="w-full h-48 object-cover rounded-lg shadow-sm" data-alt="close up of rich dark organic potting soil with perlite and natural wood fragments in soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8pkCtgmseaa4R8GzIwW-m4i8oiLyVBVFpEZV2wh3F2cFkFy3y7qPCI2NbRG0iLshdoJVOtyjwcvBhpfyGcpLDfiKSKeKnUazST0ZYgfCeArJyxyg_Ola0KL314KK5Gc5CUxuXx1f2p2afz0te89Pt_3rIMuhabPYjGaIj4gv3uMBAi_Gncc45Tp214mChsfC_ycyCPnOrdXwsheKOIYqGi5CYvayPrw3x2tI4W-JsqSHV5-8fE0_AyQf8d54BguBmWcQa_xHzhP0"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Specifications Section (No Lines, Tonal Shift) -->
+<section class="bg-surface-container-low py-20 px-6">
+<div class="max-w-5xl mx-auto">
+<h3 class="text-3xl font-noto-serif italic text-primary mb-12 text-center">Specifications</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="text-center">
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-2">Height</p>
+<p class="text-xl font-body text-primary font-semibold">4.5 - 5.0 ft</p>
+</div>
+<div class="text-center">
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-2">Pot Size</p>
+<p class="text-xl font-body text-primary font-semibold">12 inch</p>
+</div>
+<div class="text-center">
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-2">Difficulty</p>
+<p class="text-xl font-body text-primary font-semibold">Moderate</p>
+</div>
+<div class="text-center">
+<p class="text-secondary font-label text-xs uppercase tracking-widest mb-2">Pet Safety</p>
+<p class="text-xl font-body text-tertiary font-semibold">Toxic</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Bottom Interaction Bar -->
+<div class="fixed bottom-0 left-0 w-full z-50 px-6 pb-8 pt-4">
+<div class="max-w-3xl mx-auto bg-surface/90 backdrop-blur-md shadow-[0_-10px_30px_rgba(27,28,26,0.05)] rounded-full px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-6 px-4">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-label">Total</span>
+<span class="text-xl font-noto-serif text-primary">$124.00</span>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant/30"></div>
+<div class="flex items-center gap-4">
+<button class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-highest text-primary hover:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="font-body font-bold text-primary">01</span>
+<button class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-highest text-primary hover:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-label text-sm uppercase tracking-widest font-bold flex items-center gap-3 hover:scale-[0.98] transition-transform shadow-lg">
+<span class="material-symbols-outlined text-lg" data-icon="shopping_cart">shopping_cart</span>
+                Add to Cart
+            </button>
+</div>
+</div>
+</body></html>
